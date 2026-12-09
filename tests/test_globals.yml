@@ -1,0 +1,17 @@
+---
+base: roblox
+globals:
+  describe:
+    any: true
+  it:
+    any: true
+  assertEqual:
+    any: true
+  assertTrue:
+    any: true
+  assertFalse:
+    any: true
+  assertNil:
+    any: true
+  assertNotNil:
+    any: true

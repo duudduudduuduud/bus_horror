@@ -1,0 +1,4541 @@
+{
+  "ClassName": "Model",
+  "Children": [
+    {
+      "Name": "Approach",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.803921568627451,
+          0.7568627450980392,
+          0.6823529411764706
+        ],
+        "Material": "Concrete",
+        "Size": [
+          8,
+          0.18,
+          9
+        ],
+        "CFrame": [
+          668,
+          3.04,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "StoneStep_0",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.803921568627451,
+          0.7568627450980392,
+          0.6823529411764706
+        ],
+        "Material": "Concrete",
+        "Size": [
+          16,
+          0.45,
+          16
+        ],
+        "CFrame": [
+          677,
+          3.2,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "StoneStep_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.803921568627451,
+          0.7568627450980392,
+          0.6823529411764706
+        ],
+        "Material": "Concrete",
+        "Size": [
+          14,
+          0.45,
+          14
+        ],
+        "CFrame": [
+          677,
+          3.6500000000000004,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "StoneStep_2",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.803921568627451,
+          0.7568627450980392,
+          0.6823529411764706
+        ],
+        "Material": "Concrete",
+        "Size": [
+          12,
+          0.45,
+          12
+        ],
+        "CFrame": [
+          677,
+          4.1000000000000005,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "StoneStep_3",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.803921568627451,
+          0.7568627450980392,
+          0.6823529411764706
+        ],
+        "Material": "Concrete",
+        "Size": [
+          10,
+          0.45,
+          10
+        ],
+        "CFrame": [
+          677,
+          4.550000000000001,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "PedestalBase",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.25098039215686274,
+          0.3333333333333333,
+          0.28627450980392155
+        ],
+        "Material": "Concrete",
+        "Size": [
+          8,
+          1.3,
+          8
+        ],
+        "CFrame": [
+          677,
+          5.35,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "PedestalBody",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.803921568627451,
+          0.7568627450980392,
+          0.6823529411764706
+        ],
+        "Material": "Concrete",
+        "Size": [
+          6.4,
+          4.1,
+          6.4
+        ],
+        "CFrame": [
+          677,
+          8.05,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "Cornice_6.05",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.25098039215686274,
+          0.3333333333333333,
+          0.28627450980392155
+        ],
+        "Material": "Concrete",
+        "Size": [
+          7.4,
+          0.35,
+          7.4
+        ],
+        "CFrame": [
+          677,
+          6.05,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "Cornice_10.15",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.25098039215686274,
+          0.3333333333333333,
+          0.28627450980392155
+        ],
+        "Material": "Concrete",
+        "Size": [
+          7.4,
+          0.35,
+          7.4
+        ],
+        "CFrame": [
+          677,
+          10.15,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "Cornice_10.65",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.25098039215686274,
+          0.3333333333333333,
+          0.28627450980392155
+        ],
+        "Material": "Concrete",
+        "Size": [
+          7.4,
+          0.35,
+          7.4
+        ],
+        "CFrame": [
+          677,
+          10.65,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "UpperPlinth",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.803921568627451,
+          0.7568627450980392,
+          0.6823529411764706
+        ],
+        "Material": "Concrete",
+        "Size": [
+          4.8,
+          1,
+          4.8
+        ],
+        "CFrame": [
+          677,
+          11.3,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "CrossVertical",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.25098039215686274,
+          0.3333333333333333,
+          0.28627450980392155
+        ],
+        "Material": "Metal",
+        "Size": [
+          1.2,
+          13.2,
+          1.2
+        ],
+        "CFrame": [
+          677,
+          18.4,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "CrossArms",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.25098039215686274,
+          0.3333333333333333,
+          0.28627450980392155
+        ],
+        "Material": "Metal",
+        "Size": [
+          1.2,
+          1.25,
+          8.2
+        ],
+        "CFrame": [
+          677,
+          21.2,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "CrossInlayVertical",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.08,
+          12.4,
+          0.18
+        ],
+        "CFrame": [
+          676.37,
+          18.4,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "CrossInlayArms",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.08,
+          0.18,
+          7.4
+        ],
+        "CFrame": [
+          676.37,
+          21.2,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "ReliefPanel_0",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.25098039215686274,
+          0.3333333333333333,
+          0.28627450980392155
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.18,
+          3.2,
+          4.6
+        ],
+        "CFrame": [
+          680.25,
+          8.1,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "ReliefCrossStem_0",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.12,
+          2,
+          0.22
+        ],
+        "CFrame": [
+          680.38,
+          8.2,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "ReliefCrossArms_0",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.12,
+          0.22,
+          1.35
+        ],
+        "CFrame": [
+          680.38,
+          8.65,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "OliveRelief_0_0_-1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          680.4,
+          7.1,
+          -494.53000000000003,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_0_0_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          680.4,
+          7.1,
+          -491.83,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_0_1_-1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          680.4,
+          7.55,
+          -494.63163564521113,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_0_1_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          680.4,
+          7.55,
+          -491.7283643547889,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_0_2_-1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          680.4,
+          8,
+          -494.6977670354741,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_0_2_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          680.4,
+          8,
+          -491.6622329645259,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_0_3_-1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          680.4,
+          8.45,
+          -494.7052925735581,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_0_3_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          680.4,
+          8.45,
+          -491.6547074264419,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_0_4_-1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          680.4,
+          8.9,
+          -494.6515833724992,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_0_4_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          680.4,
+          8.9,
+          -491.7084166275008,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "ReliefPanel_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.25098039215686274,
+          0.3333333333333333,
+          0.28627450980392155
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.18,
+          3.2,
+          4.6
+        ],
+        "CFrame": [
+          677,
+          8.1,
+          -489.93,
+          6.123233995736766e-17,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          6.123233995736766e-17
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "ReliefCrossStem_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.12,
+          2,
+          0.22
+        ],
+        "CFrame": [
+          677,
+          8.2,
+          -489.8,
+          6.123233995736766e-17,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          6.123233995736766e-17
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "ReliefCrossArms_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.12,
+          0.22,
+          1.35
+        ],
+        "CFrame": [
+          677,
+          8.65,
+          -489.8,
+          6.123233995736766e-17,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          6.123233995736766e-17
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "OliveRelief_1_0_-1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          678.35,
+          7.1,
+          -489.78000000000003,
+          6.123233995736766e-17,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          6.123233995736766e-17
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_1_0_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          675.65,
+          7.1,
+          -489.78000000000003,
+          6.123233995736766e-17,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          6.123233995736766e-17
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_1_1_-1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          678.4516356452111,
+          7.55,
+          -489.78000000000003,
+          6.123233995736766e-17,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          6.123233995736766e-17
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_1_1_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          675.5483643547889,
+          7.55,
+          -489.78000000000003,
+          6.123233995736766e-17,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          6.123233995736766e-17
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_1_2_-1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          678.5177670354741,
+          8,
+          -489.78000000000003,
+          6.123233995736766e-17,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          6.123233995736766e-17
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_1_2_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          675.4822329645259,
+          8,
+          -489.78000000000003,
+          6.123233995736766e-17,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          6.123233995736766e-17
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_1_3_-1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          678.5252925735581,
+          8.45,
+          -489.78000000000003,
+          6.123233995736766e-17,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          6.123233995736766e-17
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_1_3_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          675.4747074264419,
+          8.45,
+          -489.78000000000003,
+          6.123233995736766e-17,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          6.123233995736766e-17
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_1_4_-1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          678.4715833724993,
+          8.9,
+          -489.78000000000003,
+          6.123233995736766e-17,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          6.123233995736766e-17
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_1_4_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          675.5284166275007,
+          8.9,
+          -489.78000000000003,
+          6.123233995736766e-17,
+          0,
+          -1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          6.123233995736766e-17
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "ReliefPanel_2",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.25098039215686274,
+          0.3333333333333333,
+          0.28627450980392155
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.18,
+          3.2,
+          4.6
+        ],
+        "CFrame": [
+          673.75,
+          8.1,
+          -493.18,
+          -1,
+          0,
+          -1.2246467991473532e-16,
+          0,
+          1,
+          0,
+          1.2246467991473532e-16,
+          0,
+          -1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "ReliefCrossStem_2",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.12,
+          2,
+          0.22
+        ],
+        "CFrame": [
+          673.62,
+          8.2,
+          -493.18,
+          -1,
+          0,
+          -1.2246467991473532e-16,
+          0,
+          1,
+          0,
+          1.2246467991473532e-16,
+          0,
+          -1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "ReliefCrossArms_2",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.12,
+          0.22,
+          1.35
+        ],
+        "CFrame": [
+          673.62,
+          8.65,
+          -493.18,
+          -1,
+          0,
+          -1.2246467991473532e-16,
+          0,
+          1,
+          0,
+          1.2246467991473532e-16,
+          0,
+          -1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "OliveRelief_2_0_-1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          673.6,
+          7.1,
+          -491.83,
+          -1,
+          0,
+          -1.2246467991473532e-16,
+          0,
+          1,
+          0,
+          1.2246467991473532e-16,
+          0,
+          -1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_2_0_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          673.6,
+          7.1,
+          -494.53000000000003,
+          -1,
+          0,
+          -1.2246467991473532e-16,
+          0,
+          1,
+          0,
+          1.2246467991473532e-16,
+          0,
+          -1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_2_1_-1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          673.6,
+          7.55,
+          -491.7283643547889,
+          -1,
+          0,
+          -1.2246467991473532e-16,
+          0,
+          1,
+          0,
+          1.2246467991473532e-16,
+          0,
+          -1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_2_1_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          673.6,
+          7.55,
+          -494.63163564521113,
+          -1,
+          0,
+          -1.2246467991473532e-16,
+          0,
+          1,
+          0,
+          1.2246467991473532e-16,
+          0,
+          -1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_2_2_-1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          673.6,
+          8,
+          -491.6622329645259,
+          -1,
+          0,
+          -1.2246467991473532e-16,
+          0,
+          1,
+          0,
+          1.2246467991473532e-16,
+          0,
+          -1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_2_2_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          673.6,
+          8,
+          -494.6977670354741,
+          -1,
+          0,
+          -1.2246467991473532e-16,
+          0,
+          1,
+          0,
+          1.2246467991473532e-16,
+          0,
+          -1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_2_3_-1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          673.6,
+          8.45,
+          -491.6547074264419,
+          -1,
+          0,
+          -1.2246467991473532e-16,
+          0,
+          1,
+          0,
+          1.2246467991473532e-16,
+          0,
+          -1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_2_3_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          673.6,
+          8.45,
+          -494.7052925735581,
+          -1,
+          0,
+          -1.2246467991473532e-16,
+          0,
+          1,
+          0,
+          1.2246467991473532e-16,
+          0,
+          -1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_2_4_-1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          673.6,
+          8.9,
+          -491.7084166275008,
+          -1,
+          0,
+          -1.2246467991473532e-16,
+          0,
+          1,
+          0,
+          1.2246467991473532e-16,
+          0,
+          -1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_2_4_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          673.6,
+          8.9,
+          -494.6515833724992,
+          -1,
+          0,
+          -1.2246467991473532e-16,
+          0,
+          1,
+          0,
+          1.2246467991473532e-16,
+          0,
+          -1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "ReliefPanel_3",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.25098039215686274,
+          0.3333333333333333,
+          0.28627450980392155
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.18,
+          3.2,
+          4.6
+        ],
+        "CFrame": [
+          677,
+          8.1,
+          -496.43,
+          -1.8369701987210297e-16,
+          0,
+          1,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          -1.8369701987210297e-16
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "ReliefCrossStem_3",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.12,
+          2,
+          0.22
+        ],
+        "CFrame": [
+          677,
+          8.2,
+          -496.56,
+          -1.8369701987210297e-16,
+          0,
+          1,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          -1.8369701987210297e-16
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "ReliefCrossArms_3",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.12,
+          0.22,
+          1.35
+        ],
+        "CFrame": [
+          677,
+          8.65,
+          -496.56,
+          -1.8369701987210297e-16,
+          0,
+          1,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          -1.8369701987210297e-16
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "OliveRelief_3_0_-1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          675.65,
+          7.1,
+          -496.58,
+          -1.8369701987210297e-16,
+          0,
+          1,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          -1.8369701987210297e-16
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_3_0_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          678.35,
+          7.1,
+          -496.58,
+          -1.8369701987210297e-16,
+          0,
+          1,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          -1.8369701987210297e-16
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_3_1_-1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          675.5483643547889,
+          7.55,
+          -496.58,
+          -1.8369701987210297e-16,
+          0,
+          1,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          -1.8369701987210297e-16
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_3_1_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          678.4516356452111,
+          7.55,
+          -496.58,
+          -1.8369701987210297e-16,
+          0,
+          1,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          -1.8369701987210297e-16
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_3_2_-1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          675.4822329645259,
+          8,
+          -496.58,
+          -1.8369701987210297e-16,
+          0,
+          1,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          -1.8369701987210297e-16
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_3_2_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          678.5177670354741,
+          8,
+          -496.58,
+          -1.8369701987210297e-16,
+          0,
+          1,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          -1.8369701987210297e-16
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_3_3_-1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          675.4747074264419,
+          8.45,
+          -496.58,
+          -1.8369701987210297e-16,
+          0,
+          1,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          -1.8369701987210297e-16
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_3_3_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          678.5252925735581,
+          8.45,
+          -496.58,
+          -1.8369701987210297e-16,
+          0,
+          1,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          -1.8369701987210297e-16
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_3_4_-1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          675.5284166275007,
+          8.9,
+          -496.58,
+          -1.8369701987210297e-16,
+          0,
+          1,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          -1.8369701987210297e-16
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "OliveRelief_3_4_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.14,
+          0.28,
+          0.46
+        ],
+        "CFrame": [
+          678.4715833724993,
+          8.9,
+          -496.58,
+          -1.8369701987210297e-16,
+          0,
+          1,
+          0,
+          1,
+          0,
+          -1,
+          0,
+          -1.8369701987210297e-16
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "BookStand",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.803921568627451,
+          0.7568627450980392,
+          0.6823529411764706
+        ],
+        "Material": "Concrete",
+        "Size": [
+          1.4,
+          1.3,
+          3
+        ],
+        "CFrame": [
+          672.5,
+          5.1,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "BookPage_-1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.9215686274509803,
+          0.9137254901960784,
+          0.8549019607843137
+        ],
+        "Material": "Marble",
+        "Size": [
+          0.18,
+          0.9,
+          1.22
+        ],
+        "CFrame": [
+          671.75,
+          5.55,
+          -493.83,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "BookPage_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": true,
+        "Color": [
+          0.9215686274509803,
+          0.9137254901960784,
+          0.8549019607843137
+        ],
+        "Material": "Marble",
+        "Size": [
+          0.18,
+          0.9,
+          1.22
+        ],
+        "CFrame": [
+          671.75,
+          5.55,
+          -492.53000000000003,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Block"
+      }
+    },
+    {
+      "Name": "CrownMedallion_0",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.3,
+          0.3,
+          0.3
+        ],
+        "CFrame": [
+          680.7,
+          10.65,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "CrownMedallion_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.3,
+          0.3,
+          0.3
+        ],
+        "CFrame": [
+          680.2042939940025,
+          10.65,
+          -491.33,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "CrownMedallion_2",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.3,
+          0.3,
+          0.3
+        ],
+        "CFrame": [
+          678.85,
+          10.65,
+          -489.9757060059976,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "CrownMedallion_3",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.3,
+          0.3,
+          0.3
+        ],
+        "CFrame": [
+          677,
+          10.65,
+          -489.48,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "CrownMedallion_4",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.3,
+          0.3,
+          0.3
+        ],
+        "CFrame": [
+          675.15,
+          10.65,
+          -489.9757060059976,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "CrownMedallion_5",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.3,
+          0.3,
+          0.3
+        ],
+        "CFrame": [
+          673.7957060059975,
+          10.65,
+          -491.33,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "CrownMedallion_6",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.3,
+          0.3,
+          0.3
+        ],
+        "CFrame": [
+          673.3,
+          10.65,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "CrownMedallion_7",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.3,
+          0.3,
+          0.3
+        ],
+        "CFrame": [
+          673.7957060059975,
+          10.65,
+          -495.03000000000003,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "CrownMedallion_8",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.3,
+          0.3,
+          0.3
+        ],
+        "CFrame": [
+          675.15,
+          10.65,
+          -496.3842939940024,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "CrownMedallion_9",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.3,
+          0.3,
+          0.3
+        ],
+        "CFrame": [
+          677,
+          10.65,
+          -496.88,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "CrownMedallion_10",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.3,
+          0.3,
+          0.3
+        ],
+        "CFrame": [
+          678.85,
+          10.65,
+          -496.3842939940024,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "CrownMedallion_11",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6470588235294118,
+          0.5372549019607843,
+          0.30196078431372547
+        ],
+        "Material": "Metal",
+        "Size": [
+          0.3,
+          0.3,
+          0.3
+        ],
+        "CFrame": [
+          680.2042939940025,
+          10.65,
+          -495.03000000000003,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "GardenLeaf_0",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.20392156862745098,
+          0.4,
+          0.21568627450980393
+        ],
+        "Material": "Grass",
+        "Size": [
+          2.5,
+          1.1,
+          2.5
+        ],
+        "CFrame": [
+          670.1763809020504,
+          3.55,
+          -512.4985165257814,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_0_0",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6627450980392157,
+          0.3137254901960784,
+          0.41568627450980394
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          670.8763809020504,
+          4.16,
+          -512.4985165257814,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_0_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6627450980392157,
+          0.3137254901960784,
+          0.41568627450980394
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          669.8229886288304,
+          4.16,
+          -511.89426996912715,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_0_2",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6627450980392157,
+          0.3137254901960784,
+          0.41568627450980394
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          669.8331983271119,
+          4.16,
+          -513.1086195664709,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "GardenLeaf_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.20392156862745098,
+          0.4,
+          0.21568627450980393
+        ],
+        "Material": "Grass",
+        "Size": [
+          2.5,
+          1.1,
+          2.5
+        ],
+        "CFrame": [
+          675,
+          3.55,
+          -510.5005080756888,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_1_0",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.9019607843137255,
+          0.8666666666666667,
+          0.7215686274509804
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          675.7,
+          4.16,
+          -510.5005080756888,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_1_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.9019607843137255,
+          0.8666666666666667,
+          0.7215686274509804
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          674.6466077267801,
+          4.16,
+          -509.89626151903457,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_1_2",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.9019607843137255,
+          0.8666666666666667,
+          0.7215686274509804
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          674.6568174250615,
+          4.16,
+          -511.1106111163783,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "GardenLeaf_2",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.20392156862745098,
+          0.4,
+          0.21568627450980393
+        ],
+        "Material": "Grass",
+        "Size": [
+          2.5,
+          1.1,
+          2.5
+        ],
+        "CFrame": [
+          679.142135623731,
+          3.55,
+          -507.32213562373096,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_2_0",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6627450980392157,
+          0.3137254901960784,
+          0.41568627450980394
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          679.842135623731,
+          4.16,
+          -507.32213562373096,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_2_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6627450980392157,
+          0.3137254901960784,
+          0.41568627450980394
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          678.788743350511,
+          4.16,
+          -506.7178890670767,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_2_2",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6627450980392157,
+          0.3137254901960784,
+          0.41568627450980394
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          678.7989530487924,
+          4.16,
+          -507.9322386644205,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "GardenLeaf_3",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.20392156862745098,
+          0.4,
+          0.21568627450980393
+        ],
+        "Material": "Grass",
+        "Size": [
+          2.5,
+          1.1,
+          2.5
+        ],
+        "CFrame": [
+          682.3205080756887,
+          3.55,
+          -503.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_3_0",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.9019607843137255,
+          0.8666666666666667,
+          0.7215686274509804
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          683.0205080756888,
+          4.16,
+          -503.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_3_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.9019607843137255,
+          0.8666666666666667,
+          0.7215686274509804
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          681.9671158024688,
+          4.16,
+          -502.5757534433458,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_3_2",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.9019607843137255,
+          0.8666666666666667,
+          0.7215686274509804
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          681.9773255007502,
+          4.16,
+          -503.79010304068953,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "GardenLeaf_4",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.20392156862745098,
+          0.4,
+          0.21568627450980393
+        ],
+        "Material": "Grass",
+        "Size": [
+          2.5,
+          1.1,
+          2.5
+        ],
+        "CFrame": [
+          684.3185165257813,
+          3.55,
+          -498.35638090205043,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_4_0",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6627450980392157,
+          0.3137254901960784,
+          0.41568627450980394
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          685.0185165257814,
+          4.16,
+          -498.35638090205043,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_4_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6627450980392157,
+          0.3137254901960784,
+          0.41568627450980394
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          683.9651242525614,
+          4.16,
+          -497.7521343453962,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_4_2",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6627450980392157,
+          0.3137254901960784,
+          0.41568627450980394
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          683.9753339508428,
+          4.16,
+          -498.96648394273996,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "GardenLeaf_5",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.20392156862745098,
+          0.4,
+          0.21568627450980393
+        ],
+        "Material": "Grass",
+        "Size": [
+          2.5,
+          1.1,
+          2.5
+        ],
+        "CFrame": [
+          685,
+          3.55,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_5_0",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.9019607843137255,
+          0.8666666666666667,
+          0.7215686274509804
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          685.7,
+          4.16,
+          -493.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_5_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.9019607843137255,
+          0.8666666666666667,
+          0.7215686274509804
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          684.6466077267801,
+          4.16,
+          -492.5757534433458,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_5_2",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.9019607843137255,
+          0.8666666666666667,
+          0.7215686274509804
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          684.6568174250615,
+          4.16,
+          -493.79010304068953,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "GardenLeaf_6",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.20392156862745098,
+          0.4,
+          0.21568627450980393
+        ],
+        "Material": "Grass",
+        "Size": [
+          2.5,
+          1.1,
+          2.5
+        ],
+        "CFrame": [
+          684.3185165257813,
+          3.55,
+          -488.0036190979496,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_6_0",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6627450980392157,
+          0.3137254901960784,
+          0.41568627450980394
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          685.0185165257814,
+          4.16,
+          -488.0036190979496,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_6_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6627450980392157,
+          0.3137254901960784,
+          0.41568627450980394
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          683.9651242525614,
+          4.16,
+          -487.39937254129535,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_6_2",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6627450980392157,
+          0.3137254901960784,
+          0.41568627450980394
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          683.9753339508428,
+          4.16,
+          -488.6137221386391,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "GardenLeaf_7",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.20392156862745098,
+          0.4,
+          0.21568627450980393
+        ],
+        "Material": "Grass",
+        "Size": [
+          2.5,
+          1.1,
+          2.5
+        ],
+        "CFrame": [
+          682.3205080756887,
+          3.55,
+          -483.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_7_0",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.9019607843137255,
+          0.8666666666666667,
+          0.7215686274509804
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          683.0205080756888,
+          4.16,
+          -483.18,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_7_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.9019607843137255,
+          0.8666666666666667,
+          0.7215686274509804
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          681.9671158024688,
+          4.16,
+          -482.5757534433458,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_7_2",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.9019607843137255,
+          0.8666666666666667,
+          0.7215686274509804
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          681.9773255007502,
+          4.16,
+          -483.79010304068953,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "GardenLeaf_8",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.20392156862745098,
+          0.4,
+          0.21568627450980393
+        ],
+        "Material": "Grass",
+        "Size": [
+          2.5,
+          1.1,
+          2.5
+        ],
+        "CFrame": [
+          679.142135623731,
+          3.55,
+          -479.03786437626906,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_8_0",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6627450980392157,
+          0.3137254901960784,
+          0.41568627450980394
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          679.842135623731,
+          4.16,
+          -479.03786437626906,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_8_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6627450980392157,
+          0.3137254901960784,
+          0.41568627450980394
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          678.788743350511,
+          4.16,
+          -478.4336178196148,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_8_2",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6627450980392157,
+          0.3137254901960784,
+          0.41568627450980394
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          678.7989530487924,
+          4.16,
+          -479.6479674169586,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "GardenLeaf_9",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.20392156862745098,
+          0.4,
+          0.21568627450980393
+        ],
+        "Material": "Grass",
+        "Size": [
+          2.5,
+          1.1,
+          2.5
+        ],
+        "CFrame": [
+          675,
+          3.55,
+          -475.8594919243112,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_9_0",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.9019607843137255,
+          0.8666666666666667,
+          0.7215686274509804
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          675.7,
+          4.16,
+          -475.8594919243112,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_9_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.9019607843137255,
+          0.8666666666666667,
+          0.7215686274509804
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          674.6466077267801,
+          4.16,
+          -475.255245367657,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_9_2",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.9019607843137255,
+          0.8666666666666667,
+          0.7215686274509804
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          674.6568174250615,
+          4.16,
+          -476.46959496500074,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "GardenLeaf_10",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.20392156862745098,
+          0.4,
+          0.21568627450980393
+        ],
+        "Material": "Grass",
+        "Size": [
+          2.5,
+          1.1,
+          2.5
+        ],
+        "CFrame": [
+          670.1763809020504,
+          3.55,
+          -473.86148347421863,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_10_0",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6627450980392157,
+          0.3137254901960784,
+          0.41568627450980394
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          670.8763809020504,
+          4.16,
+          -473.86148347421863,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_10_1",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6627450980392157,
+          0.3137254901960784,
+          0.41568627450980394
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          669.8229886288304,
+          4.16,
+          -473.2572369175644,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    },
+    {
+      "Name": "Flower_10_2",
+      "ClassName": "Part",
+      "Properties": {
+        "Anchored": true,
+        "CanCollide": false,
+        "Color": [
+          0.6627450980392157,
+          0.3137254901960784,
+          0.41568627450980394
+        ],
+        "Material": "SmoothPlastic",
+        "Size": [
+          0.55,
+          0.45,
+          0.55
+        ],
+        "CFrame": [
+          669.8331983271119,
+          4.16,
+          -474.47158651490815,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "TopSurface": "Smooth",
+        "BottomSurface": "Smooth",
+        "Shape": "Ball"
+      }
+    }
+  ]
+}

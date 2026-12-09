@@ -1,0 +1,58 @@
+{
+  "name": "Bus Station South Court",
+  "servePort": 34896,
+  "servePlaceIds": [
+    105750473077842
+  ],
+  "tree": {
+    "$className": "DataModel",
+    "$ignoreUnknownInstances": true,
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "$ignoreUnknownInstances": true,
+      "Server": {
+        "$className": "Script",
+        "$ignoreUnknownInstances": true,
+        "StationAdministration": {
+          "$path": "../src/server/StationAdministration"
+        }
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "$ignoreUnknownInstances": true,
+      "Folder": {
+        "$className": "Folder",
+        "$ignoreUnknownInstances": true,
+        "Map": {
+          "$className": "Model",
+          "$ignoreUnknownInstances": true,
+          "Districts": {
+            "$className": "Folder",
+            "$ignoreUnknownInstances": true,
+            "MetropolisBusStation": {
+              "$path": "MetropolisBusStation.model.json"
+            }
+          }
+        }
+      },
+      "NamLakesideTrees": {
+        "$path": "NamLakesideTrees.rbxm"
+      },
+      "Map": {
+        "$className": "Model",
+        "$ignoreUnknownInstances": true,
+        "Districts": {
+          "$className": "Folder",
+          "$ignoreUnknownInstances": true,
+          "MetropolisBusStation": {
+            "$path": "MetropolisBusStation.model.json"
+          },
+          "BusStationSouthCourt": {
+            "$path": "BusStationSouthCourt.model.json"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"name":"Cathedral Garden","servePort":34897,"servePlaceIds":[105750473077842],"tree":{"$className":"DataModel","$ignoreUnknownInstances":true,"Workspace":{"$className":"Workspace","$ignoreUnknownInstances":true,"CathedralGarden":{"$path":"CathedralGarden.model.json"},"EastGreenSpaceTrees":{"$path":"EastGreenSpaceTrees.rbxm"}}}}

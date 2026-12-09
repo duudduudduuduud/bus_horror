@@ -1,0 +1,27 @@
+{
+  "name": "Bus Horror - Stop 06 alignment",
+  "servePort": 34887,
+  "servePlaceIds": [105750473077842],
+  "tree": {
+    "$className": "DataModel", "$ignoreUnknownInstances": true,
+    "Workspace": {
+      "$className": "Workspace", "$ignoreUnknownInstances": true,
+      "Map": {
+        "$className": "Model", "$ignoreUnknownInstances": true,
+        "Route": {
+          "$className": "Model", "$ignoreUnknownInstances": true,
+          "Stops": {
+            "$className": "Model", "$ignoreUnknownInstances": true,
+            "Stop_06": {
+              "$className": "Model", "$ignoreUnknownInstances": true,
+              "Stop_06_Zone": {
+                "$className": "Part", "$ignoreUnknownInstances": true,
+                "$properties": { "Position": [-634, 5.05, -5.2] }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

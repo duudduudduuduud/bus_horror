@@ -1,0 +1,309 @@
+{
+  "name": "Bus Horror - City Streets",
+  "servePlaceIds": [
+    105750473077842
+  ],
+  "servePort": 34885,
+  "tree": {
+    "$className": "DataModel",
+    "$ignoreUnknownInstances": true,
+    "Workspace": {
+      "$className": "Workspace",
+      "$ignoreUnknownInstances": true,
+      "Map": {
+        "$className": "Model",
+        "$ignoreUnknownInstances": true,
+        "CityStreets": {
+          "$path": "CityStreets.rbxm"
+        },
+        "Route": {
+          "$className": "Model",
+          "$ignoreUnknownInstances": true,
+          "Stops": {
+            "$className": "Model",
+            "$ignoreUnknownInstances": true,
+            "Stop_01": {
+              "$className": "Model",
+              "$ignoreUnknownInstances": true,
+              "Stop_01_Marker": {
+                "$attributes": {
+                  "DwellTimeSeconds": 8,
+                  "StopIndex": 1,
+                  "StopName": "Khu Công Nghiệp"
+                },
+                "$className": "Part",
+                "$ignoreUnknownInstances": true,
+                "$properties": {
+                  "Anchored": true,
+                  "CFrame": [
+                    -523,
+                    8,
+                    -62.95000076293945,
+                    -1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    -1
+                  ],
+                  "CanCollide": true,
+                  "CanQuery": true,
+                  "CanTouch": true,
+                  "Color": [
+                    0.19,
+                    0.34,
+                    0.36
+                  ],
+                  "Material": "Metal",
+                  "Size": [
+                    1.3,
+                    9,
+                    1.3
+                  ],
+                  "Tags": [
+                    "BH_Stop"
+                  ],
+                  "Transparency": 0
+                }
+              },
+              "Stop_01_Zone": {
+                "$attributes": {
+                  "DwellTimeSeconds": 8,
+                  "StopIndex": 1,
+                  "StopName": "Khu Công Nghiệp"
+                },
+                "$className": "Part",
+                "$ignoreUnknownInstances": true,
+                "$properties": {
+                  "Anchored": true,
+                  "CFrame": [
+                    -537,
+                    5.050000190734863,
+                    -45.95000076293945,
+                    -1,
+                    0,
+                    0,
+                    0,
+                    1,
+                    0,
+                    0,
+                    0,
+                    -1
+                  ],
+                  "CanCollide": false,
+                  "CanQuery": true,
+                  "CanTouch": true,
+                  "Color": [
+                    0.19,
+                    0.34,
+                    0.36
+                  ],
+                  "Material": "Metal",
+                  "Size": [
+                    12,
+                    4,
+                    28
+                  ],
+                  "Tags": [
+                    "BH_Stop",
+                    "BH_BoardingZone"
+                  ],
+                  "Transparency": 1
+                }
+              }
+            },
+            "Stop_03": {
+              "$className": "Model",
+              "$ignoreUnknownInstances": true,
+              "Stop_03_Marker": {
+                "$attributes": {
+                  "DwellTimeSeconds": 8,
+                  "StopIndex": 3,
+                  "StopName": "Bảo Tàng Lịch Sử"
+                },
+                "$className": "Part",
+                "$ignoreUnknownInstances": true,
+                "$properties": {
+                  "Anchored": true,
+                  "CFrame": [
+                    295,
+                    8,
+                    -431,
+                    0,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    -1,
+                    0,
+                    0
+                  ],
+                  "CanCollide": true,
+                  "CanQuery": true,
+                  "CanTouch": true,
+                  "Color": [
+                    0.19,
+                    0.34,
+                    0.36
+                  ],
+                  "Material": "Metal",
+                  "Size": [
+                    1.3,
+                    9,
+                    1.3
+                  ],
+                  "Tags": [
+                    "BH_Stop"
+                  ],
+                  "Transparency": 0
+                }
+              },
+              "Stop_03_Zone": {
+                "$attributes": {
+                  "DwellTimeSeconds": 8,
+                  "StopIndex": 3,
+                  "StopName": "Bảo Tàng Lịch Sử"
+                },
+                "$className": "Part",
+                "$ignoreUnknownInstances": true,
+                "$properties": {
+                  "Anchored": true,
+                  "CFrame": [
+                    315,
+                    5.050000190734863,
+                    -444,
+                    0,
+                    0,
+                    1,
+                    0,
+                    1,
+                    0,
+                    -1,
+                    0,
+                    0
+                  ],
+                  "CanCollide": false,
+                  "CanQuery": true,
+                  "CanTouch": true,
+                  "Color": [
+                    0.19,
+                    0.34,
+                    0.36
+                  ],
+                  "Material": "Metal",
+                  "Size": [
+                    11.5,
+                    4,
+                    28
+                  ],
+                  "Tags": [
+                    "BH_Stop",
+                    "BH_BoardingZone"
+                  ],
+                  "Transparency": 1
+                }
+              }
+            },
+            "Stop_04": {
+              "$className": "Model",
+              "$ignoreUnknownInstances": true,
+              "Stop_04_Marker": {
+                "$attributes": {
+                  "DwellTimeSeconds": 8,
+                  "StopIndex": 4,
+                  "StopName": "Khuôn Viên Công Viên"
+                },
+                "$className": "Part",
+                "$ignoreUnknownInstances": true,
+                "$properties": {
+                  "Anchored": true,
+                  "CFrame": [
+                    774.4093017578125,
+                    8,
+                    107.9537124633789,
+                    0.7421026229858398,
+                    0,
+                    -0.670286238193512,
+                    0,
+                    1,
+                    0,
+                    0.670286238193512,
+                    0,
+                    0.7421026229858398
+                  ],
+                  "CanCollide": true,
+                  "CanQuery": true,
+                  "CanTouch": true,
+                  "Color": [
+                    0.19,
+                    0.34,
+                    0.36
+                  ],
+                  "Material": "Metal",
+                  "Size": [
+                    1.3,
+                    9,
+                    1.3
+                  ],
+                  "Tags": [
+                    "BH_Stop"
+                  ],
+                  "Transparency": 0
+                }
+              },
+              "Stop_04_Zone": {
+                "$attributes": {
+                  "DwellTimeSeconds": 8,
+                  "StopIndex": 4,
+                  "StopName": "Khuôn Viên Công Viên"
+                },
+                "$className": "Part",
+                "$ignoreUnknownInstances": true,
+                "$properties": {
+                  "Anchored": true,
+                  "CFrame": [
+                    796.193603515625,
+                    5.050000190734863,
+                    104.72196960449219,
+                    0.7421026229858398,
+                    0,
+                    -0.670286238193512,
+                    0,
+                    1,
+                    0,
+                    0.670286238193512,
+                    0,
+                    0.7421026229858398
+                  ],
+                  "CanCollide": false,
+                  "CanQuery": true,
+                  "CanTouch": true,
+                  "Color": [
+                    0.19,
+                    0.34,
+                    0.36
+                  ],
+                  "Material": "Metal",
+                  "Size": [
+                    12,
+                    4,
+                    28
+                  ],
+                  "Tags": [
+                    "BH_Stop",
+                    "BH_BoardingZone"
+                  ],
+                  "Transparency": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

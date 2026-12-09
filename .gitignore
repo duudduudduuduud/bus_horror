@@ -6,3 +6,25 @@
 /*.rbxl.lock
 
 sourcemap.json
+
+# Roblox binary & XML place/model files (huge and unreadable as text)
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Wally / Pesde package manager folders & lockfiles
+Packages/
+ServerPackages/
+DevPackages/
+wally.lock
+pesde.lock
+
+# Build outputs & local tooling caches
+build/
+dist/
+sourcemap.json
+.pesde/
+.lune/

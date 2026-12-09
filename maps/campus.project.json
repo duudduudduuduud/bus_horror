@@ -1,0 +1,3397 @@
+{
+  "name": "Industrial campus fence and Stop 06",
+  "servePlaceIds": [
+    105750473077842
+  ],
+  "servePort": 34886,
+  "tree": {
+    "$className": "DataModel",
+    "$ignoreUnknownInstances": true,
+    "Workspace": {
+      "$className": "Workspace",
+      "$ignoreUnknownInstances": true,
+      "Map": {
+        "$className": "Model",
+        "$ignoreUnknownInstances": true,
+        "Districts": {
+          "$className": "Folder",
+          "$ignoreUnknownInstances": true,
+          "Khu_Cong_Nghiep": {
+            "$className": "Model",
+            "$ignoreUnknownInstances": true,
+            "FactoryCampus": {
+              "$className": "Model",
+              "$ignoreUnknownInstances": true,
+              "PerimeterFence": {
+                "$className": "Model",
+                "$ignoreUnknownInstances": true,
+                "EastNorth_50": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -601,
+                      5,
+                      -380.225
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      3.55
+                    ]
+                  }
+                },
+                "EastNorth_75": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -601,
+                      7.5,
+                      -380.225
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      3.55
+                    ]
+                  }
+                },
+                "EastSouth_50": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -601,
+                      5,
+                      -34.775
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      3.55
+                    ]
+                  }
+                },
+                "EastSouth_75": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -601,
+                      7.5,
+                      -34.775
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      3.55
+                    ]
+                  }
+                },
+                "GateCap_622": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.75,
+                      0.78,
+                      0.8
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -622,
+                      10.45,
+                      -32.5
+                    ],
+                    "Size": [
+                      1.7,
+                      0.45,
+                      1.7
+                    ]
+                  }
+                },
+                "GateCap_638": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.75,
+                      0.78,
+                      0.8
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -638,
+                      10.45,
+                      -32.5
+                    ],
+                    "Size": [
+                      1.7,
+                      0.45,
+                      1.7
+                    ]
+                  }
+                },
+                "GatePillar_622": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.5,
+                      0.29,
+                      0.21
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -622,
+                      6.75,
+                      -32.5
+                    ],
+                    "Size": [
+                      1.4,
+                      7,
+                      1.4
+                    ]
+                  }
+                },
+                "GatePillar_638": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.5,
+                      0.29,
+                      0.21
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -638,
+                      6.75,
+                      -32.5
+                    ],
+                    "Size": [
+                      1.4,
+                      7,
+                      1.4
+                    ]
+                  }
+                },
+                "North_0_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -800.3333333333333,
+                      5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.293333333333372,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_0_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -800.3333333333333,
+                      7.5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.293333333333372,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_10_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -627,
+                      5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.29333333333326,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_10_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -627,
+                      7.5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.29333333333326,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_11_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -609.6666666666667,
+                      5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.293333333333372,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_11_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -609.6666666666667,
+                      7.5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.293333333333372,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_1_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -783,
+                      5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.29333333333326,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_1_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -783,
+                      7.5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.29333333333326,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_2_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -765.6666666666667,
+                      5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.293333333333372,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_2_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -765.6666666666667,
+                      7.5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.293333333333372,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_3_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -748.3333333333333,
+                      5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.293333333333372,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_3_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -748.3333333333333,
+                      7.5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.293333333333372,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_4_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -731,
+                      5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.29333333333326,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_4_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -731,
+                      7.5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.29333333333326,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_5_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -713.6666666666667,
+                      5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.293333333333372,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_5_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -713.6666666666667,
+                      7.5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.293333333333372,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_6_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -696.3333333333333,
+                      5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.293333333333372,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_6_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -696.3333333333333,
+                      7.5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.293333333333372,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_7_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -679,
+                      5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.29333333333326,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_7_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -679,
+                      7.5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.29333333333326,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_8_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -661.6666666666667,
+                      5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.293333333333372,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_8_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -661.6666666666667,
+                      7.5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.293333333333372,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_9_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -644.3333333333333,
+                      5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.293333333333372,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "North_9_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -644.3333333333333,
+                      7.5,
+                      -382.5
+                    ],
+                    "Size": [
+                      16.293333333333372,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "Post_-6010_-325": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -601,
+                      6,
+                      -32.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-6010_-3825": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -601,
+                      6,
+                      -382.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-6115_-325": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -611.5,
+                      6,
+                      -32.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-6183_-3825": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -618.3333333333334,
+                      6,
+                      -382.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-6220_-325": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -622,
+                      6,
+                      -32.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-6357_-3825": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -635.6666666666666,
+                      6,
+                      -382.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-6380_-325": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -638,
+                      6,
+                      -32.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-6530_-3825": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -653,
+                      6,
+                      -382.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-6551_-325": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -655.1,
+                      6,
+                      -32.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-6703_-3825": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -670.3333333333334,
+                      6,
+                      -382.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-6722_-325": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -672.2,
+                      6,
+                      -32.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-6877_-3825": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -687.6666666666666,
+                      6,
+                      -382.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-6893_-325": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -689.3,
+                      6,
+                      -32.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-7050_-3825": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -705,
+                      6,
+                      -382.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-7064_-325": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -706.4,
+                      6,
+                      -32.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-7223_-3825": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -722.3333333333334,
+                      6,
+                      -382.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-7235_-325": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -723.5,
+                      6,
+                      -32.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-7397_-3825": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -739.6666666666666,
+                      6,
+                      -382.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-7406_-325": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -740.6,
+                      6,
+                      -32.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-7570_-3825": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -757,
+                      6,
+                      -382.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-7577_-325": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -757.7,
+                      6,
+                      -32.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-7743_-3825": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -774.3333333333334,
+                      6,
+                      -382.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-7748_-325": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -774.8,
+                      6,
+                      -32.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-7917_-3825": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -791.6666666666666,
+                      6,
+                      -382.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-7919_-325": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -791.9,
+                      6,
+                      -32.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-8090_-1025": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -809,
+                      6,
+                      -102.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-8090_-1200": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -809,
+                      6,
+                      -120
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-8090_-1375": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -809,
+                      6,
+                      -137.50000000000003
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-8090_-1550": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -809,
+                      6,
+                      -155
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-8090_-1725": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -809,
+                      6,
+                      -172.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-8090_-1900": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -809,
+                      6,
+                      -189.99999999999997
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-8090_-2075": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -809,
+                      6,
+                      -207.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-8090_-2250": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -809,
+                      6,
+                      -225
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-8090_-2425": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -809,
+                      6,
+                      -242.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-8090_-2600": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -809,
+                      6,
+                      -260
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-8090_-2775": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -809,
+                      6,
+                      -277.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-8090_-2950": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -809,
+                      6,
+                      -295
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-8090_-3125": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -809,
+                      6,
+                      -312.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-8090_-325": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -809,
+                      6,
+                      -32.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-8090_-3300": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -809,
+                      6,
+                      -330
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-8090_-3475": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -809,
+                      6,
+                      -347.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-8090_-3650": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -809,
+                      6,
+                      -365
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-8090_-3825": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -809,
+                      6,
+                      -382.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-8090_-500": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -809,
+                      6,
+                      -50
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-8090_-675": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -809,
+                      6,
+                      -67.5
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "Post_-8090_-850": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.6,
+                      0.35,
+                      0.26
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -809,
+                      6,
+                      -85
+                    ],
+                    "Size": [
+                      1,
+                      5.5,
+                      1
+                    ]
+                  }
+                },
+                "SouthE_0_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -616.75,
+                      5,
+                      -32.5
+                    ],
+                    "Size": [
+                      9.46,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthE_0_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -616.75,
+                      7.5,
+                      -32.5
+                    ],
+                    "Size": [
+                      9.46,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthE_1_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -606.25,
+                      5,
+                      -32.5
+                    ],
+                    "Size": [
+                      9.46,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthE_1_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -606.25,
+                      7.5,
+                      -32.5
+                    ],
+                    "Size": [
+                      9.46,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthGateThreshold": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.72,
+                      0.72,
+                      0.68
+                    ],
+                    "Material": "Concrete",
+                    "Position": [
+                      -630,
+                      3.12,
+                      -27.75
+                    ],
+                    "Size": [
+                      16,
+                      0.56,
+                      5.5
+                    ]
+                  }
+                },
+                "SouthW_0_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -800.45,
+                      5,
+                      -32.5
+                    ],
+                    "Size": [
+                      16.060000000000024,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthW_0_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -800.45,
+                      7.5,
+                      -32.5
+                    ],
+                    "Size": [
+                      16.060000000000024,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthW_1_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -783.3499999999999,
+                      5,
+                      -32.5
+                    ],
+                    "Size": [
+                      16.060000000000024,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthW_1_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -783.3499999999999,
+                      7.5,
+                      -32.5
+                    ],
+                    "Size": [
+                      16.060000000000024,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthW_2_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -766.25,
+                      5,
+                      -32.5
+                    ],
+                    "Size": [
+                      16.05999999999991,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthW_2_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -766.25,
+                      7.5,
+                      -32.5
+                    ],
+                    "Size": [
+                      16.05999999999991,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthW_3_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -749.1500000000001,
+                      5,
+                      -32.5
+                    ],
+                    "Size": [
+                      16.060000000000024,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthW_3_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -749.1500000000001,
+                      7.5,
+                      -32.5
+                    ],
+                    "Size": [
+                      16.060000000000024,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthW_4_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -732.05,
+                      5,
+                      -32.5
+                    ],
+                    "Size": [
+                      16.060000000000024,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthW_4_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -732.05,
+                      7.5,
+                      -32.5
+                    ],
+                    "Size": [
+                      16.060000000000024,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthW_5_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -714.95,
+                      5,
+                      -32.5
+                    ],
+                    "Size": [
+                      16.060000000000024,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthW_5_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -714.95,
+                      7.5,
+                      -32.5
+                    ],
+                    "Size": [
+                      16.060000000000024,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthW_6_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -697.8499999999999,
+                      5,
+                      -32.5
+                    ],
+                    "Size": [
+                      16.060000000000024,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthW_6_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -697.8499999999999,
+                      7.5,
+                      -32.5
+                    ],
+                    "Size": [
+                      16.060000000000024,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthW_7_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -680.75,
+                      5,
+                      -32.5
+                    ],
+                    "Size": [
+                      16.05999999999991,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthW_7_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -680.75,
+                      7.5,
+                      -32.5
+                    ],
+                    "Size": [
+                      16.05999999999991,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthW_8_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -663.6500000000001,
+                      5,
+                      -32.5
+                    ],
+                    "Size": [
+                      16.060000000000024,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthW_8_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -663.6500000000001,
+                      7.5,
+                      -32.5
+                    ],
+                    "Size": [
+                      16.060000000000024,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthW_9_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -646.55,
+                      5,
+                      -32.5
+                    ],
+                    "Size": [
+                      16.060000000000024,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "SouthW_9_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -646.55,
+                      7.5,
+                      -32.5
+                    ],
+                    "Size": [
+                      16.060000000000024,
+                      0.35,
+                      0.35
+                    ]
+                  }
+                },
+                "West_0_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      5,
+                      -373.75
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_0_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      7.5,
+                      -373.75
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_10_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      5,
+                      -198.75
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_10_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      7.5,
+                      -198.75
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_11_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      5,
+                      -181.25
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_11_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      7.5,
+                      -181.25
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_12_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      5,
+                      -163.75
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_12_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      7.5,
+                      -163.75
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_13_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      5,
+                      -146.25
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_13_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      7.5,
+                      -146.25
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_14_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      5,
+                      -128.75
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_14_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      7.5,
+                      -128.75
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_15_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      5,
+                      -111.25
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_15_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      7.5,
+                      -111.25
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_16_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      5,
+                      -93.75
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_16_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      7.5,
+                      -93.75
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_17_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      5,
+                      -76.25
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_17_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      7.5,
+                      -76.25
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_18_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      5,
+                      -58.75
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_18_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      7.5,
+                      -58.75
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_19_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      5,
+                      -41.25
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_19_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      7.5,
+                      -41.25
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_1_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      5,
+                      -356.25
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_1_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      7.5,
+                      -356.25
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_2_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      5,
+                      -338.75
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_2_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      7.5,
+                      -338.75
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_3_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      5,
+                      -321.25
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_3_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      7.5,
+                      -321.25
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_4_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      5,
+                      -303.75
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_4_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      7.5,
+                      -303.75
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_5_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      5,
+                      -286.25
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_5_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      7.5,
+                      -286.25
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_6_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      5,
+                      -268.75
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_6_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      7.5,
+                      -268.75
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_7_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      5,
+                      -251.25
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_7_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      7.5,
+                      -251.25
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_8_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      5,
+                      -233.75
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_8_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      7.5,
+                      -233.75
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_9_r1": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      5,
+                      -216.25
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                },
+                "West_9_r2": {
+                  "$className": "Part",
+                  "$properties": {
+                    "Anchored": true,
+                    "Color": [
+                      0.31,
+                      0.36,
+                      0.35
+                    ],
+                    "Material": "Metal",
+                    "Position": [
+                      -809,
+                      7.5,
+                      -216.25
+                    ],
+                    "Size": [
+                      0.35,
+                      0.35,
+                      16.46
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "Route": {
+          "$className": "Model",
+          "$ignoreUnknownInstances": true,
+          "Stops": {
+            "$className": "Model",
+            "$ignoreUnknownInstances": true,
+            "Stop_06": {
+              "$className": "Model",
+              "$ignoreUnknownInstances": true,
+              "Stop_06_Bench": {
+                "$className": "Part",
+                "$properties": {
+                  "Anchored": true,
+                  "Color": [
+                    0.55,
+                    0.37,
+                    0.23
+                  ],
+                  "Material": "Wood",
+                  "Position": [
+                    -634,
+                    4.9,
+                    -18.4
+                  ],
+                  "Size": [
+                    9,
+                    0.45,
+                    1.8
+                  ]
+                }
+              },
+              "Stop_06_Flag": {
+                "$className": "Part",
+                "$properties": {
+                  "Anchored": true,
+                  "Color": [
+                    0.1,
+                    0.26,
+                    0.3
+                  ],
+                  "Material": "Metal",
+                  "Position": [
+                    -652.2,
+                    11.4,
+                    -18.4
+                  ],
+                  "Size": [
+                    6.2,
+                    3.1,
+                    0.5
+                  ]
+                },
+                "Back": {
+                  "$className": "SurfaceGui",
+                  "$properties": {
+                    "Face": "Back"
+                  },
+                  "Number": {
+                    "$className": "TextLabel",
+                    "$properties": {
+                      "BackgroundTransparency": 1,
+                      "Size": {
+                        "UDim2": [
+                          [
+                            1,
+                            0
+                          ],
+                          [
+                            1,
+                            0
+                          ]
+                        ]
+                      },
+                      "Text": "TRẠM 06 | CẢNG - KCN",
+                      "TextColor3": [
+                        1,
+                        0.96,
+                        0.8
+                      ],
+                      "TextScaled": true
+                    }
+                  }
+                }
+              },
+              "Stop_06_KCN_Path": {
+                "$className": "Part",
+                "$properties": {
+                  "Anchored": true,
+                  "Color": [
+                    0.72,
+                    0.72,
+                    0.68
+                  ],
+                  "Material": "Concrete",
+                  "Position": [
+                    -630,
+                    3.2,
+                    -23.75
+                  ],
+                  "Size": [
+                    16,
+                    0.5,
+                    2.46
+                  ]
+                }
+              },
+              "Stop_06_Marker": {
+                "$attributes": {
+                  "DwellTimeSeconds": 8,
+                  "StopIndex": 6,
+                  "StopName": "Cảng – Khu Công Nghiệp"
+                },
+                "$className": "Part",
+                "$properties": {
+                  "Anchored": true,
+                  "Color": [
+                    0.31,
+                    0.36,
+                    0.35
+                  ],
+                  "Material": "Metal",
+                  "Position": [
+                    -651.75,
+                    8,
+                    -18.4
+                  ],
+                  "Size": [
+                    2.5,
+                    9,
+                    1.6
+                  ],
+                  "Tags": [
+                    "BH_Stop"
+                  ]
+                }
+              },
+              "Stop_06_Platform": {
+                "$className": "Part",
+                "$properties": {
+                  "Anchored": true,
+                  "Color": [
+                    0.72,
+                    0.72,
+                    0.68
+                  ],
+                  "Material": "Concrete",
+                  "Position": [
+                    -632,
+                    3.2,
+                    -17.5
+                  ],
+                  "Size": [
+                    64,
+                    0.5,
+                    10
+                  ]
+                }
+              },
+              "Stop_06_ShelterRoof": {
+                "$className": "Part",
+                "$properties": {
+                  "Anchored": true,
+                  "Color": [
+                    0.16,
+                    0.28,
+                    0.34
+                  ],
+                  "Material": "Metal",
+                  "Position": [
+                    -634,
+                    11.35,
+                    -19.5
+                  ],
+                  "Size": [
+                    16.4,
+                    0.45,
+                    5
+                  ]
+                }
+              },
+              "Stop_06_Zone": {
+                "$attributes": {
+                  "DwellTimeSeconds": 8,
+                  "StopIndex": 6,
+                  "StopName": "Cảng – Khu Công Nghiệp"
+                },
+                "$className": "Part",
+                "$properties": {
+                  "Anchored": true,
+                  "CanCollide": false,
+                  "Color": [
+                    0.28,
+                    0.75,
+                    0.42
+                  ],
+                  "Material": "SmoothPlastic",
+                  "Position": [
+                    -634,
+                    4.9,
+                    -7.2
+                  ],
+                  "Size": [
+                    28,
+                    3.8,
+                    10
+                  ],
+                  "Tags": [
+                    "BH_Stop",
+                    "BH_BoardingZone"
+                  ],
+                  "Transparency": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

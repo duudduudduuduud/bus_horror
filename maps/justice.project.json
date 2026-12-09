@@ -1,0 +1,74 @@
+{
+  "name": "Justice Exterior",
+  "servePort": 34888,
+  "servePlaceIds": [
+    105750473077842
+  ],
+  "tree": {
+    "$className": "DataModel",
+    "$ignoreUnknownInstances": true,
+    "Workspace": {
+      "$className": "Workspace",
+      "$ignoreUnknownInstances": true,
+      "Map": {
+        "$className": "Model",
+        "$ignoreUnknownInstances": true,
+        "Districts": {
+          "$className": "Folder",
+          "$ignoreUnknownInstances": true,
+          "Co_Quan_Tu_Phap": {
+            "$className": "Model",
+            "$ignoreUnknownInstances": true,
+            "JusticeExterior": {
+              "$path": "JusticeExterior.rbxm"
+            },
+            "Co_Quan_Tu_Phap_Blockout": {
+              "$className": "Part",
+              "$ignoreUnknownInstances": true,
+              "$properties": {
+                "Transparency": 1,
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false
+              }
+            }
+          }
+        },
+        "Landmarks": {
+          "$className": "Folder",
+          "$ignoreUnknownInstances": true,
+          "Co_Quan_Tu_Phap_Landmark": {
+            "$className": "Model",
+            "$ignoreUnknownInstances": true,
+            "Co_Quan_Tu_Phap_Dome": {
+              "$className": "Part",
+              "$ignoreUnknownInstances": true,
+              "$properties": {
+                "Transparency": 1,
+                "CanCollide": false,
+                "CanQuery": false,
+                "CanTouch": false
+              }
+            },
+            "Co_Quan_Tu_Phap_RoofLabel": {
+              "$className": "Part",
+              "$ignoreUnknownInstances": true,
+              "$properties": {
+                "Position": [
+                  -442,
+                  30.09,
+                  -130
+                ],
+                "Size": [
+                  50,
+                  0.18,
+                  46
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
